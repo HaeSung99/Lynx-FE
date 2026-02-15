@@ -1,0 +1,8 @@
+/* 전역 보조 스타일 (Ant Design 위주 사용) */
+#root {
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+}
